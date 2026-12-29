@@ -9,7 +9,7 @@ When can your app say “Saved”? If users expect their work on every device, s
 Run this in your terminal to make the skill available across your projects.
 
 ```sh
-git clone https://github.com/traddmccorkle/bootstrap-experts.git ~/.agents/skills/bootstrap-experts
+git clone https://github.com/trxdd/bootstrap-experts.git ~/.agents/skills/bootstrap-experts
 ```
 
 If the skill doesn’t appear, restart Codex.
