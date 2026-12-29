@@ -1,24 +1,31 @@
 # Bootstrap Experts
 
-Bootstrap Experts is a Codex skill that turns expert research into design rules, writing guides, and tests for your project.
+Bootstrap Experts is a Codex skill that researches a design decision and turns what it finds into guidance and checks for your project.
 
-## Which experts would a detective game need?
+## Which experts would an MMORPG need?
 
-A train ticket and a coffee mug sit on a desk. How do you show players they can examine both without giving away which one solves the case?
+A raid boss starts casting *Ruin*. If nobody stops the spell, the whole group dies. Should every player see **Interrupt now**? What if their interrupt is still on cooldown?
 
-Bootstrap Experts reads your brief and code, [identifies the relevant specialties](references/research.md), and looks for published work that can help resolve the trade-off. Here’s how three perspectives could shape this scene.
+Bootstrap Experts reads your brief and code, then usually [chooses three to five specialist perspectives](references/research.md). It looks for published work by practitioners, platform guidelines, and examples from similar products. The sources vary with the decision.
 
-| What the research says | How it shapes this game |
+Here’s how that research could shape this raid.
+
+| Specialty and source | Proposed guidance for your game |
 | --- | --- |
-| **Puzzle design** · [Andrejs Klavins](https://www.gamedeveloper.com/design/case-of-the-golden-idol) describes how a will in *The Case of the Golden Idol* gave away the answer to an inheritance puzzle. | `docs/principles.md` — Let players compare the departure time with the suspect’s alibi. Leave the contradiction for them to discover. |
-| **Accessibility** · [Xbox’s accessibility guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) recommend conveying important information through more than one sense. | `docs/design-guide.md` — Give both objects the same focus outline and audio cue. A special chime for the ticket would give it away. |
-| **UX writing** · [Apple writers Kaely Coon and Jennifer Bush](https://developer.apple.com/videos/play/wwdc2022/10037/) explain how a label helps people predict what happens next. | `docs/voice-and-tone.md` — Use “Examine mug” and “Examine ticket.” “Collect evidence” would tell players what to think before they’ve looked. |
+| **Encounter design** · The [Guild Wars 2 raid team](https://www.guildwars2.com/en/news/encounter-design-killing-players-in-fun-and-interesting-ways/) describes an attack that fell out of sync and killed players without clear feedback. | Tie the warning to the live cast. Clear it as soon as anyone interrupts the boss. |
+| **Combat UI** · [Final Fantasy XIV](https://eu.finalfantasyxiv.com/uiguide/battle/battle-target/ecast_interrupted.html) marks spells that can be silenced on the enemy’s cast bar. | Mark *Ruin* on the boss’s cast bar for everyone. Show each player separately whether their interrupt is ready. |
+| **Accessibility** · [Xbox’s guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) recommend multiple ways to perceive important cues. | Pair a distinct icon with a sound so players can spot the warning without relying on color or sound alone. |
+| **UX writing** · [Apple writers Kaely Coon and Jennifer Bush](https://developer.apple.com/videos/play/wwdc2022/10037/) explain how to anticipate the reader’s next action. | Show “Interrupt now” to players who can act. For someone on cooldown, show the time remaining. |
 
-The three perspectives suggest one rule. **Show players what they can examine. Let them decide what matters.**
+**Proposed rule for `docs/principles.md`**
 
-To test it, `docs/goals.md` could include a playtest. Can a new player find both objects? If they single out the ticket, ask what tipped them off. Was it the departure time or a hint from the interface?
+Warn the whole raid. Show “Interrupt now” only to players who can stop the spell.
 
-Codex links these guides from `AGENTS.md` so it can apply the same rule in the next room.
+**Playtest for `docs/goals.md`**
+
+Mute the sound. Start the fight with one player’s interrupt ready and the other’s on cooldown. Can both spot the cast? Does only the first see “Interrupt now”? When they stop the spell, both warnings should disappear.
+
+Codex links the guides from `AGENTS.md` so it can apply the same rule to the next boss.
 
 ## Install for Codex
 
@@ -45,8 +52,9 @@ Show the evidence, the smallest fix, and how to check it.
 ```text
 $bootstrap-experts bootstrap
 Read our brief and existing docs. Pick one decision we’ll face again.
-Find relevant experts who approach it from different angles.
-Use their published work to propose a rule and a way to test it.
+Find published work by practitioners who approach it differently.
+Cite each source and show how it changes the rule you propose.
+Explain how to test that rule.
 ```
 
 Codex builds on your [existing guides](references/outputs.md) and reports [what it verified](references/verification.md). It flags anything that needs human input, like the playtest above.
