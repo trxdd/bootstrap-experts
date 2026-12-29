@@ -1,8 +1,19 @@
 # Bootstrap Experts
 
-A Codex skill that turns recurring product decisions into guidance and checks that live in your repo.
+A Codex skill that turns your project brief into design principles, example copy, and checks for future changes.
 
-When can your app say “Saved”? If users expect their work on every device, saving a local copy may be only the first step. Bootstrap Experts helps you trace the save flow, document when to say “Saved on this device,” and test what happens if the upload fails.
+Say you’re building a detective game. A train ticket and a coffee mug sit on a desk. How do you show players they can examine both without giving away which one solves the case?
+
+Bootstrap Experts reads your code and design notes, then researches how other games handle clues. It brings together game design, UX writing, and playtesting in a few short guides. Here’s what might go in your repo.
+
+| Project file | Example guidance |
+| --- | --- |
+| `docs/principles.md` | Show players what they can examine. Let them decide what matters. |
+| `docs/design-guide.md` | Use the same focus outline for every object players can examine, including the mug and the ticket. |
+| `docs/voice-and-tone.md` | Use “Examine ticket” instead of “Collect evidence.” |
+| `docs/goals.md` | Watch a new player explore the room. Can they tell both objects are interactive? Does the interface give away the clue? |
+
+Codex links the guides from `AGENTS.md` so it can follow the same rules when you build the next room.
 
 ## Install for Codex
 
@@ -28,17 +39,18 @@ Show the evidence, the smallest fix, and how to check it.
 
 ```text
 $bootstrap-experts bootstrap
-Use our docs and tests to identify one recurring product decision.
-Document how to make it and verify the result.
+Read our brief and existing docs. Pick one decision we’ll face again.
+Research how similar projects handle it, write a guide, and show
+how to check that we’re following it.
 ```
 
-Codex fills gaps in your [project guides](references/outputs.md) and links them from `AGENTS.md`. It [runs a check](references/verification.md) on both a passing and a failing case, then reports what it verified and what still needs your judgment.
+Codex builds on your [existing guides](references/outputs.md) and reports [what it verified](references/verification.md). It flags anything that needs human input, like the playtest above.
 
 ## Other ways to use it
 
 Replace `audit` with one of these modes.
 
-- [`writing`](references/writing.md) helps define voice, terminology, and copy for tricky moments like failed uploads.
+- [`writing`](references/writing.md) helps you set the tone for character dialogue and action prompts.
 - [`learn`](references/learning.md) proposes a rule or test when the same correction keeps coming up.
 - [`evaluate`](references/evaluation.md) compares two versions of your guidance on the same tasks.
 
