@@ -6,6 +6,8 @@ Start with one real journey and a moment when competing priorities change what y
 
 Usually choose three to five perspectives with conflicting priorities. These are analytical roles. Use separate agents only when the task calls for them and delegation is authorized. Never imply a real expert reviewed the work.
 
+When planning, give every specialist the same [builder context](planning.md) and next decision. Explain what the builder can try now, what would block it and what evidence would justify more resources. If a source assumes a studio, adapt the technique to the actual team. Flag any recommendation that needs a different team or budget as a separate option. Resolve conflicts against the same constraints before combining the advice.
+
 For each, find precise domain terms worth knowing, a concrete failure mode, a constraint with its source, and an observation that would overturn the recommendation. Keep vocabulary only where it improves decisions. Drop roles that make identical predictions.
 
 For example, a sound designer wants an audible transition, a DSP engineer wants peak headroom, and a content designer wants a control name that predicts the result. Test neighboring positions, extremes and the listening route. A passing peak check cannot settle perceived harshness.

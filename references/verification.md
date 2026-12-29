@@ -7,3 +7,9 @@ Exercise the same check on a known success and a known failure. Use a disposable
 Vary an assumption that the ordinary test makes, such as integer clock readings, default settings, uninterrupted connectivity or first launch. Test both sides of a boundary. Distinguish executing a model, building code, running the app, observing real hardware and testing with people. Do not claim a higher level of evidence than obtained. Report unavailable checks and the smallest way to close the gap.
 
 Use existing project commands and protect working data. Clean up only resources created for the check, following local instructions. For docs-only scope, exercise an existing path or a standalone example without modifying product code. A link check alone proves only that a file exists.
+
+## Check the plan
+
+For planning work, trace the first experiment, architecture, staffing, schedule and costs back to the [builder’s circumstances](planning.md). Can they run that experiment with the stated tools, time and cash? Check every specialist and the synthesis. If an assumption changed, revise all affected recommendations and recalculate any runway or sales target.
+
+Try one counterexample. Would a higher quota help while waiting for a hardware test? If the builder explicitly hires two engineers, do their costs appear in the schedule and budget? For multi-session work, verify the checkpoint says what to test now and where to resume.

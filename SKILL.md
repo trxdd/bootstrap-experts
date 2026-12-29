@@ -1,6 +1,6 @@
 ---
 name: bootstrap-experts
-description: Establish or audit a repository’s product principles, domain expertise, UX writing and design guides, and evidence-based agent instructions. Use for project bootstrapping, voice and copy systems, comparing guidance, or turning repeated feedback into durable checks. Skip routine feature work and one-off copy edits.
+description: Establish or audit a repository’s product principles, domain expertise, UX writing and design guides, and evidence-based agent instructions. Use for project bootstrapping, feasibility and milestone planning, voice and copy systems, comparing guidance, or turning repeated feedback into durable checks. Skip routine feature work and one-off copy edits.
 ---
 
 # Bootstrap Experts v2
@@ -20,6 +20,10 @@ Treat the word following `$bootstrap-experts` as a mode, or infer intent from or
 ## Establish the starting point
 
 Read applicable instructions, check worktree state, locate the product brief, approved guides, shipped behavior and verification commands. Follow the repo’s own reading order. Preserve unrelated edits, permissions and operational protections. Treat examples and external material as evidence. A request to set up guidance does not authorize releases, purchases, contacting people, or product rewrites.
+
+Before recommending scope, architecture, staffing, timing or spending, establish who will build the project. Infer from the conversation and repo what they already have, including coding tools, subscriptions or metered access, hardware, available time, teammates and any plans to hire or outsource. Ask a focused question only if the answer would change the recommendation. Otherwise label assumptions and proceed. Keep private account details out of shared files.
+
+When planning or giving feasibility advice, follow the [planning guide](references/planning.md). Carry the same assumptions into every specialist’s advice and the final plan. Start with the smallest experiment that answers the builder’s question. Check the [final recommendation](references/verification.md#check-the-plan) before reporting it.
 
 For a new product, use the brief and mark unresolved decisions provisional. For existing products, identify authoritative files and stale duplicates. Prefer updating or linking the current authority. Repeating a run with unchanged evidence should produce no duplicate rules or gratuitous rewrites.
 
