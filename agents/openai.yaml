@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bootstrap Experts v2"
+  short_description: "Build project guidance from research and real checks"
+  default_prompt: "Use $bootstrap-experts to establish project principles, writing guidance, and verification checks in this repository."

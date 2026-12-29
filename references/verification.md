@@ -1,0 +1,9 @@
+# Verify the check itself
+
+Choose one expensive or recurring decision. State the outcome, competing predictions and cheapest observation that distinguishes them. Trace a real user path to the implementation and existing checks. Record revision, setup and initial behavior.
+
+Exercise the same check on a known success and a known failure. Use a disposable fixture, prior revision or reversible fault in an isolated copy. Confirm the failure is for the intended reason. Inspect the process status, executed test count and skips. For a command that aggregates checks, fail a middle step while a later one would pass. Check a missing prerequisite. Never relax acceptance criteria to get green.
+
+Vary an assumption that the ordinary test makes, such as integer clock readings, default settings, uninterrupted connectivity or first launch. Test both sides of a boundary. Distinguish executing a model, building code, running the app, observing real hardware and testing with people. Do not claim a higher level of evidence than obtained. Report unavailable checks and the smallest way to close the gap.
+
+Use existing project commands and protect working data. Clean up only resources created for the check, following local instructions. For docs-only scope, exercise an existing path or a standalone example without modifying product code. A link check alone proves only that a file exists.
