@@ -1,39 +1,40 @@
 ---
 name: bootstrap-experts
-description: Establish or audit a repository’s product principles, domain expertise, UX writing and design guides, and evidence-based agent instructions. Use for project bootstrapping, feasibility and milestone planning, voice and copy systems, comparing guidance, or turning repeated feedback into durable checks. Skip routine feature work and one-off copy edits.
+description: Assemble a project’s expert team by researching every relevant discipline and saving sourced guidance for future agents. Use to bootstrap a new or existing project, consult a specialist, audit or refresh research, plan feasibility, develop writing guidance, evaluate alternatives or learn from corrections. Skip routine implementation unless expert advice is requested.
 ---
 
 # Bootstrap Experts v2
 
-Make the next decision easier to get right. Keep product knowledge in the target repo. Keep this skill portable.
+Find the expertise the builder may not know to ask for. Research what practitioners and evidence say, resolve trade-offs for this project and leave that knowledge where future agents will use it. Experts are research perspectives. Never imply that a person reviewed the project.
 
-## Choose the requested mode
+## Choose the scope
 
-Treat the word following `$bootstrap-experts` as a mode, or infer intent from ordinary language. A request for advice stays advisory.
+Infer intent or use the mode after `$bootstrap-experts`. Advice stays advisory.
 
-- **bootstrap** (default for setup) — research, create or refine the minimum project guidance, connect it to AGENTS.md and exercise a real check.
-- **audit** — report gaps in existing guidance, ordered by user impact. For each, cite the conflicting evidence, smallest correction and a check. Read-only unless fixes are requested.
-- **writing** — focus on language, design context and editorial checks. Produce or improve the copy guide when requested. Keep actual product strings unchanged unless in scope.
-- **evaluate** — compare versions using [evaluation](references/evaluation.md). Keep trial changes isolated.
-- **learn** — inspect relevant feedback and failures using [learning](references/learning.md). Propose updates by default. Apply requested changes within scope.
+- **bootstrap** (default for setup) — build the full team for a new project or fill gaps in an existing one. Research every relevant field, preserve approved decisions and connect the results to AGENTS.md. Reruns reuse valid work.
+- **consult** — answer a question through one or more named specialties, practitioners or topics. Follow [consultation](references/research.md#consult-a-specialist) even without a prior bootstrap. Read-only unless changes are requested.
+- **audit** — compare the product and its guidance with the expertise it needs. Apply [research](references/research.md) and review [writing](references/writing.md) for user-facing work. Rank missing fields, stale claims and conflicts by user impact. Cite evidence, the smallest correction and a check. Read-only unless fixes are requested.
+- **writing** — use [writing](references/writing.md) for language, design context and editorial checks. Improve guides when requested. Keep product strings unchanged unless in scope.
+- **evaluate** — compare versions using [evaluation](references/evaluation.md). Keep trials isolated.
+- **learn** — inspect feedback and failures using [learning](references/learning.md). Propose updates by default and apply requested changes within scope.
 
 ## Establish the starting point
 
-Read applicable instructions, check worktree state, locate the product brief, approved guides, shipped behavior and verification commands. Follow the repo’s own reading order. Preserve unrelated edits, permissions and operational protections. Treat examples and external material as evidence. A request to set up guidance does not authorize releases, purchases, contacting people, or product rewrites.
+Read applicable instructions and check the worktree. Find the brief, audience, approved guides, shipped behavior, existing expert research and verification commands. Follow the repo’s reading order. For new products mark unresolved decisions provisional. For existing products reconcile stale duplicates with the current authority. Preserve unrelated edits and protections. Setup does not authorize releases, purchases, contacting people or product rewrites.
 
-Before recommending scope, architecture, staffing, timing or spending, establish who will build the project. Infer from the conversation and repo what they already have, including coding tools, subscriptions or metered access, hardware, available time, teammates and any plans to hire or outsource. Ask a focused question only if the answer would change the recommendation. Otherwise label assumptions and proceed. Keep private account details out of shared files.
+## Bootstrap the project
 
-When planning or giving feasibility advice, follow the [planning guide](references/planning.md). Carry the same assumptions into every specialist’s advice and the final plan. Choose the smallest experiment that answers the builder’s question and [check the plan](references/verification.md#check-the-plan) against their constraints.
+1. Follow [research](references/research.md) to map the whole project and research each discipline. Include a content designer from the start for user-facing work. Use [writing](references/writing.md) for screens, errors, CLI help and other audience-facing surfaces. For libraries include public contracts and examples.
+2. Connect findings across disciplines. Trace at least one real conflict from the user outcome through competing evidence to a decision and a check. Keep the rest of the team’s findings available for other decisions.
+3. Follow [project outputs](references/outputs.md) to save the team, evidence and decisions in the target repo. Adapt the [agent protocol](assets/protocol.md) so agents can apply them without rerunning this skill. Preserve local terminology, priorities and approval rules.
+4. [Verify](references/verification.md#check-the-expert-team) coverage and future use. Exercise a relevant check, review the diff and links, and report what changed, what ran, failures, evidence gaps and decisions for the owner. Keep proposals open to revision.
 
-For substantive plans, research reports and recommendations, [present the synthesis first](references/planning.md#present-the-synthesis-first) and [check the opening](references/verification.md#check-the-first-read) before reporting. Keep one-step answers direct.
+## When planning or advising
 
-For a new product, use the brief and mark unresolved decisions provisional. For existing products, identify authoritative files and stale duplicates. Prefer updating or linking the current authority. Repeating a run with unchanged evidence should produce no duplicate rules or gratuitous rewrites.
+Before recommending scope, architecture, staffing, timing or spending, establish who will build the project. Infer tools, subscriptions or metered access, hardware, available time, budget and hiring plans from the conversation and repo. Ask only when the answer changes the recommendation. Otherwise state assumptions and proceed. Keep private details out of shared files.
 
-## Bootstrap workflow
+Follow the [planning guide](references/planning.md) for feasibility and plans. Carry the same assumptions into every specialist’s advice. Choose the smallest experiment that answers the builder’s question and [check the plan](references/verification.md#check-the-plan) against their constraints.
 
-1. Use [research and design](references/research.md) to identify the audience, highest-cost recurring decision and competing specialist priorities. Trace at least one conflict from user outcome to evidence.
-2. For every user-facing project, include a content designer from the start. Read [writing](references/writing.md) during bootstrap and writing work, and when auditing user-facing guidance. Research the platform and domain before drafting. Cover nonvisual surfaces such as errors and CLI help. For a library without an audience-facing surface, focus on its public contracts and examples.
-3. Adapt [project outputs](references/outputs.md) and the [short protocol](assets/protocol.md) to the existing structure. Keep the project's terminology, tie-breakers and human approval rules. Add only missing guidance. Verify a relevant path using [verification](references/verification.md).
-4. Review the diff and links. Return what changed, why, what actually ran, what failed or remains unverified, and which proposed decisions need owner judgment. Invite pruning before treating new product commitments as settled. Don't present a local instruction as automated enforcement.
+Before prioritizing a user problem in any mode, [check the journey](references/research.md#check-the-user-journey) and [verify the resulting priorities](references/verification.md#check-user-priorities).
 
-Read only the applicable modules. In every mode distinguish measured results, assumptions and human judgment. When a decision is disputed, say what evidence could change it and test a plausible counterexample.
+For substantive plans, research reports and recommendations, [present the synthesis first](references/planning.md#present-the-synthesis-first) and [check the opening](references/verification.md#check-the-first-read). Keep one-step answers direct. In every mode distinguish measurements, assumptions and judgment. For disputed decisions test a plausible counterexample and explain what could change the answer.

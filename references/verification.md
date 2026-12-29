@@ -19,3 +19,13 @@ Pick one decision from the opening and follow it to the relevant trade-off and e
 For planning work, trace the first experiment, architecture, staffing, schedule and costs back to the [builder’s circumstances](planning.md). Can they run that experiment with the stated tools, time and cash? Check every specialist and the synthesis. If an assumption changed, revise all affected recommendations and recalculate any runway or sales target.
 
 Try one counterexample. Would a higher quota help while waiting for a hardware test? If the builder explicitly hires two engineers, do their costs appear in the schedule and budget? For multi-session work, verify the checkpoint says what to test now and where to resume.
+
+## Check user priorities
+
+Before reporting a priority, trace the claimed sequence back to [the actual evidence](research.md#check-the-user-journey). Remove unsupported details. Does independent evidence still justify the ranking? If it falls apart, replace it with a provisional experiment. Carry corrections through every affected recommendation, default, milestone and test. Keep uncertainty that changes the next step in the opening and put supporting evidence within easy reach.
+
+## Check the expert team
+
+Compare the roster against the whole product, including its domain, implementation, audience and path to market. For every material field verify a finding, a traceable source, a decision and a check, or an explicit research gap. Inspect whether the source supports the claim at the stated scope.
+
+Start from the target AGENTS.md without relying on this conversation or the installed skill. Trace two different decisions to the relevant guidance, evidence and checks. Try one by specialist name and one by ordinary task. Verify that a repeated bootstrap with unchanged evidence would preserve approved work without duplicating it. Report gaps separately from completed research.
