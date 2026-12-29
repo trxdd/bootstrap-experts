@@ -1,6 +1,16 @@
 # Plan around the builder
 
-Summarize the next decision, who will do the work, and the time, tools, hardware and extra cash available. Identify assumptions that could change the plan. Never infer a paid tier, quota or reset cadence from a tool name. Keep the immediate feasibility question separate from a possible production plan.
+## Present the synthesis first
+
+Apply [PACE](writing.md#apply-pace) to the answer itself, in chat or Markdown. Open with what the user wants to accomplish and how the parts work together. For a focused decision, lead with the recommendation and the trade-off that matters most.
+
+In a build plan, distinguish the first useful milestone from the experiment that tests one part of it. Show what to try first, what success looks like and any blocker that changes the next step.
+
+Use a sentence, a short flow or a sketch, whichever makes the relationships clearest. Group deeper advice by the decision it informs. Use descriptive headings, links or expandable sections so readers can go straight from a part of the system to its trade-offs and evidence. A one-step question may need only a sentence. Use PACE to guide the writing without printing a checklist.
+
+## Establish feasibility
+
+Identify the next decision, who will do the work, and the time, tools, hardware and extra cash available. Call out assumptions that could change the plan. Never infer a paid tier, quota or reset cadence from a tool name. Keep the immediate feasibility question separate from a possible production plan.
 
 For example, a solo developer with a coding subscription, a wheel and a computer wants to judge drift feel. Check steering input and force feedback on the existing wheel first. Then have the driver try to catch a slide with one rear-wheel-drive car on a local skidpad. A physics trace can help diagnose a problem. Only the driver can judge the feel. Target $0 in new spending using existing hardware and included usage. If the wheel is unsupported, check available drivers before pricing a replacement.
 

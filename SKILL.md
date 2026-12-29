@@ -23,7 +23,9 @@ Read applicable instructions, check worktree state, locate the product brief, ap
 
 Before recommending scope, architecture, staffing, timing or spending, establish who will build the project. Infer from the conversation and repo what they already have, including coding tools, subscriptions or metered access, hardware, available time, teammates and any plans to hire or outsource. Ask a focused question only if the answer would change the recommendation. Otherwise label assumptions and proceed. Keep private account details out of shared files.
 
-When planning or giving feasibility advice, follow the [planning guide](references/planning.md). Carry the same assumptions into every specialist’s advice and the final plan. Start with the smallest experiment that answers the builder’s question. Check the [final recommendation](references/verification.md#check-the-plan) before reporting it.
+When planning or giving feasibility advice, follow the [planning guide](references/planning.md). Carry the same assumptions into every specialist’s advice and the final plan. Choose the smallest experiment that answers the builder’s question and [check the plan](references/verification.md#check-the-plan) against their constraints.
+
+For substantive plans, research reports and recommendations, [present the synthesis first](references/planning.md#present-the-synthesis-first) and [check the opening](references/verification.md#check-the-first-read) before reporting. Keep one-step answers direct.
 
 For a new product, use the brief and mark unresolved decisions provisional. For existing products, identify authoritative files and stale duplicates. Prefer updating or linking the current authority. Repeating a run with unchanged evidence should produce no duplicate rules or gratuitous rewrites.
 

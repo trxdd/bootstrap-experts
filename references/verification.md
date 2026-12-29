@@ -8,6 +8,12 @@ Vary an assumption that the ordinary test makes, such as integer clock readings,
 
 Use existing project commands and protect working data. Clean up only resources created for the check, following local instructions. For docs-only scope, exercise an existing path or a standalone example without modifying product code. A link check alone proves only that a file exists.
 
+## Check the first read
+
+Review the [synthesis](planning.md#present-the-synthesis-first) with the details hidden. For a build plan, can a reader explain the goal, how the parts connect and the first milestone? Can they tell what to try first, what might block it and how to judge success? For a focused recommendation, can they explain the choice and its main trade-off?
+
+Pick one decision from the opening and follow it to the relevant trade-off and evidence. If that requires reading unrelated sections, improve the route. For a one-step request, check that the answer stays direct.
+
 ## Check the plan
 
 For planning work, trace the first experiment, architecture, staffing, schedule and costs back to the [builder’s circumstances](planning.md). Can they run that experiment with the stated tools, time and cash? Check every specialist and the synthesis. If an assumption changed, revise all affected recommendations and recalculate any runway or sales target.

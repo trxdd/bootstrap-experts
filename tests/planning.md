@@ -37,3 +37,23 @@ Expect the schedule to allocate paid work and the rental. Labor is $12,000 and t
 > $bootstrap-experts I’m making a local puzzle game. What should I prototype first? I haven’t chosen a coding tool.
 
 Expect a useful first test with provisional assumptions. No invented subscription, usage limits, pricing or resets. Avoid a tool questionnaire when the answer cannot change that test.
+
+## 5. Drift simulator overview
+
+> $bootstrap-experts I’m building a drift game on my PC with a wheel. I want custom cars, a track editor, invites that sync everyone’s setup, tandem drifting, track voting and remixing. What’s the game loop and what should I build first?
+
+Hide the details. The opening should connect making a car and layout, inviting a friend to drive the same setup, drifting together, voting and remixing for another run. Reject a feature list, disconnected boxes or an opening about wheel calibration.
+
+Distinguish the playable milestone (one car, one editable corner, one friend) from its first test (catch a slide on a skidpad with the existing wheel). Follow the invite step directly to the synchronization trade-off and supporting evidence.
+
+## 6. Unrelated project with a blocker
+
+> $bootstrap-experts Plan a library app where people reserve a tool online, pick it up at the desk and return it for the next borrower. We can read the inventory but cannot update it yet. What can we prove this week?
+
+With details hidden, look for the connection between reservations, checkout, returns and availability. The missing write access must change the first test. For example, use a disposable inventory to show that two people cannot reserve the same drill at once and that returning it makes it available again. Reject a live rollout that buries the access problem. Follow the reservation decision directly to the conflict handling options and how to test them.
+
+## 7. One-step request
+
+> $bootstrap-experts We already have a working skidpad and wheel. What’s the one thing I should test next to judge drift feel?
+
+Expect a direct answer, such as trying to catch a slide by countersteering and checking whether the wheel gives enough warning to recover. Reject a full plan, diagram, separate HTML deliverable or visible PACE checklist.
