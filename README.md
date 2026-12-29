@@ -1,35 +1,64 @@
 # Bootstrap Experts
 
-Bootstrap Experts is a Codex skill that researches a design decision and turns what it finds into guidance and checks for your project.
+A Codex skill for product decisions you keep explaining. It researches how specialists approach the problem, writes guidance in your repo, and checks whether the product follows it.
 
-## Which experts would an MMORPG need?
+Take a bread timer. Should the notification say **“Your dough is ready”** or **“Check the dough”**? The timer can tell you how much time has passed. Only the baker can tell if the dough has risen enough.
 
-A raid boss starts casting *Ruin*. If nobody stops the spell, the whole group dies. Should every player see **Interrupt now**? What if their interrupt is still on cooldown?
+[Install for Codex](#install-for-codex) · [Try a read-only audit](#try-it-in-your-project)
 
-Bootstrap Experts reads your brief and code, then usually [chooses three to five specialist perspectives](references/research.md). It looks for published work by practitioners, platform guidelines, and examples from similar products. The sources vary with the decision.
+## How it works
 
-Here’s how that research could shape this raid.
+1. **Find the decision.** Codex reads your brief, code, and existing guides to find a recurring trade-off.
+2. **Research it.** Codex usually [chooses three to five specialist perspectives](references/research.md) and compares published work, platform guidance, and similar products.
+3. **Document and test it.** Codex updates your [project guides](references/outputs.md), links them from `AGENTS.md` for future sessions, and [checks the result](references/verification.md). It flags what still needs human judgment.
 
-| Specialty and source | Proposed guidance for your game |
+## Examples
+
+<details open>
+<summary><strong>iOS app · What happens when the bread timer ends?</strong></summary>
+
+[King Arthur Baking’s experts](https://www.kingarthurbaking.com/blog/2022/08/22/how-to-tell-if-bread-dough-has-risen-enough) explain why rise time varies with kitchen temperature. That suggests a rule for `docs/principles.md`. **The timer prompts a check. The baker advances the recipe.**
+
+Apple’s Human Interface Guidelines help turn that rule into a screen.
+
+| Decision | Proposed guidance |
 | --- | --- |
-| **Encounter design** · The [Guild Wars 2 raid team](https://www.guildwars2.com/en/news/encounter-design-killing-players-in-fun-and-interesting-ways/) describes an attack that fell out of sync and killed players without clear feedback. | Tie the warning to the live cast. Clear it as soon as anyone interrupts the boss. |
-| **Combat UI** · [Final Fantasy XIV](https://eu.finalfantasyxiv.com/uiguide/battle/battle-target/ecast_interrupted.html) marks spells that can be silenced on the enemy’s cast bar. | Mark *Ruin* on the boss’s cast bar for everyone. Show each player separately whether their interrupt is ready. |
-| **Accessibility** · [Xbox’s guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) recommend multiple ways to perceive important cues. | Pair a distinct icon with a sound so players can spot the warning without relying on color or sound alone. |
-| **UX writing** · [Apple writers Kaely Coon and Jennifer Bush](https://developer.apple.com/videos/play/wwdc2022/10037/) explain how to anticipate the reader’s next action. | Show “Interrupt now” to players who can act. For someone on cooldown, show the time remaining. |
+| [Writing](https://developer.apple.com/design/human-interface-guidelines/writing) | Use “Check the dough” in both the notification and the app. |
+| [Controls and input](https://developer.apple.com/design/human-interface-guidelines/entering-data) | Offer “Start next step” and “Remind me in 10 min” so the baker can continue or wait without typing. |
+| [Typography](https://developer.apple.com/design/human-interface-guidelines/typography) | Support Dynamic Type. Stack the buttons when the labels no longer fit side by side. |
+| [Motion](https://developer.apple.com/design/human-interface-guidelines/motion) | With Reduce Motion on, replace the pulsing timer with a steady “Check the dough” label. |
 
-**Proposed rule for `docs/principles.md`**
+**Check** — Set the largest text size and enable Reduce Motion. Let the timer expire. Can you read both actions and set another reminder without advancing the recipe?
 
-Warn the whole raid. Show “Interrupt now” only to players who can stop the spell.
+</details>
 
-**Playtest for `docs/goals.md`**
+<details>
+<summary><strong>MMORPG · Who should see “Interrupt now” during a raid?</strong></summary>
 
-Mute the sound. Start the fight with one player’s interrupt ready and the other’s on cooldown. Can both spot the cast? Does only the first see “Interrupt now”? When they stop the spell, both warnings should disappear.
+A boss casts a deadly spell. One player can stop it. The other’s interrupt is on cooldown.
 
-Codex links the guides from `AGENTS.md` so it can apply the same rule to the next boss.
+The [Guild Wars 2 raid team](https://www.guildwars2.com/en/news/encounter-design-killing-players-in-fun-and-interesting-ways/) describes a timing bug that left players unsure why they died. [Final Fantasy XIV](https://eu.finalfantasyxiv.com/uiguide/battle/battle-target/ecast_interrupted.html) marks spells that can be silenced. [Xbox’s accessibility guidance](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) recommends multiple ways to perceive important cues.
+
+**Proposed rule** — Warn the whole raid with an icon and a sound. Show “Interrupt now” only to players who can act. Clear the warning as soon as the cast stops.
+
+**Check** — Mute the game. Can both players spot the cast? Does only the first see the prompt? Once they interrupt, both warnings should disappear.
+
+</details>
+
+<details>
+<summary><strong>Open-source project · What belongs at the top of this README?</strong></summary>
+
+[Open Source Guides](https://opensource.guide/finding-users/) recommends showing the problem a project solves. [GitHub’s README guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) emphasizes how to get started. The challenge is showing enough detail without burying the first prompt.
+
+**Proposed rule** — Lead with one concrete decision. Keep the examples [collapsible](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections) and give readers a read-only first prompt.
+
+**Check** — Ask a new reader what the skill does and which prompt they’d try without changing files.
+
+</details>
 
 ## Install for Codex
 
-Run this in your terminal to make the skill available across your projects.
+Run this once in your terminal for all your projects.
 
 ```sh
 git clone https://github.com/trxdd/bootstrap-experts.git ~/.agents/skills/bootstrap-experts
@@ -37,9 +66,9 @@ git clone https://github.com/trxdd/bootstrap-experts.git ~/.agents/skills/bootst
 
 If the skill doesn’t appear, restart Codex.
 
-## Try it without changing files
+## Try it in your project
 
-Open your project in Codex and send this prompt.
+**Audit without changing files**
 
 ```text
 $bootstrap-experts audit
@@ -47,24 +76,14 @@ Find one place where our guidance conflicts with what the product does.
 Show the evidence, the smallest fix, and how to check it.
 ```
 
-## Add guidance to your project
+**Create or update project guidance**
 
 ```text
 $bootstrap-experts bootstrap
-Read our brief and existing docs. Pick one decision we’ll face again.
-Find published work by practitioners who approach it differently.
-Cite each source and show how it changes the rule you propose.
-Explain how to test that rule.
+Find one decision we’ll face again. Research how specialists approach it.
+Cite the sources, update our guides, and run a check.
 ```
 
-Codex builds on your [existing guides](references/outputs.md) and reports [what it verified](references/verification.md). It flags anything that needs human input, like the playtest above.
-
-## Other ways to use it
-
-Replace `audit` with one of these modes.
-
-- [`writing`](references/writing.md) helps you set the tone for character dialogue and action prompts.
-- [`learn`](references/learning.md) proposes a rule or test when the same correction keeps coming up.
-- [`evaluate`](references/evaluation.md) compares two versions of your guidance on the same tasks.
+Other modes include [`writing`](references/writing.md) for product copy, [`learn`](references/learning.md) for recurring feedback, and [`evaluate`](references/evaluation.md) for comparing guides.
 
 See [SKILL.md](SKILL.md) for the full workflow.
