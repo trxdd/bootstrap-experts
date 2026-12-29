@@ -1,19 +1,24 @@
 # Bootstrap Experts
 
-A Codex skill that turns your project brief into design principles, example copy, and checks for future changes.
+Bootstrap Experts is a Codex skill that turns expert research into design rules, writing guides, and tests for your project.
 
-Say you’re building a detective game. A train ticket and a coffee mug sit on a desk. How do you show players they can examine both without giving away which one solves the case?
+## Which experts would a detective game need?
 
-Bootstrap Experts reads your code and design notes, then researches how other games handle clues. It brings together game design, UX writing, and playtesting in a few short guides. Here’s what might go in your repo.
+A train ticket and a coffee mug sit on a desk. How do you show players they can examine both without giving away which one solves the case?
 
-| Project file | Example guidance |
+Bootstrap Experts reads your brief and code, [identifies the relevant specialties](references/research.md), and looks for published work that can help resolve the trade-off. Here’s how three perspectives could shape this scene.
+
+| What the research says | How it shapes this game |
 | --- | --- |
-| `docs/principles.md` | Show players what they can examine. Let them decide what matters. |
-| `docs/design-guide.md` | Use the same focus outline for every object players can examine, including the mug and the ticket. |
-| `docs/voice-and-tone.md` | Use “Examine ticket” instead of “Collect evidence.” |
-| `docs/goals.md` | Watch a new player explore the room. Can they tell both objects are interactive? Does the interface give away the clue? |
+| **Puzzle design** · [Andrejs Klavins](https://www.gamedeveloper.com/design/case-of-the-golden-idol) describes how a will in *The Case of the Golden Idol* gave away the answer to an inheritance puzzle. | `docs/principles.md` — Let players compare the departure time with the suspect’s alibi. Leave the contradiction for them to discover. |
+| **Accessibility** · [Xbox’s accessibility guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) recommend conveying important information through more than one sense. | `docs/design-guide.md` — Give both objects the same focus outline and audio cue. A special chime for the ticket would give it away. |
+| **UX writing** · [Apple writers Kaely Coon and Jennifer Bush](https://developer.apple.com/videos/play/wwdc2022/10037/) explain how a label helps people predict what happens next. | `docs/voice-and-tone.md` — Use “Examine mug” and “Examine ticket.” “Collect evidence” would tell players what to think before they’ve looked. |
 
-Codex links the guides from `AGENTS.md` so it can follow the same rules when you build the next room.
+The three perspectives suggest one rule. **Show players what they can examine. Let them decide what matters.**
+
+To test it, `docs/goals.md` could include a playtest. Can a new player find both objects? If they single out the ticket, ask what tipped them off. Was it the departure time or a hint from the interface?
+
+Codex links these guides from `AGENTS.md` so it can apply the same rule in the next room.
 
 ## Install for Codex
 
@@ -40,8 +45,8 @@ Show the evidence, the smallest fix, and how to check it.
 ```text
 $bootstrap-experts bootstrap
 Read our brief and existing docs. Pick one decision we’ll face again.
-Research how similar projects handle it, write a guide, and show
-how to check that we’re following it.
+Find relevant experts who approach it from different angles.
+Use their published work to propose a rule and a way to test it.
 ```
 
 Codex builds on your [existing guides](references/outputs.md) and reports [what it verified](references/verification.md). It flags anything that needs human input, like the playtest above.
